@@ -2,6 +2,17 @@
 
 A comprehensive compiler for an extended version of the MiniC language, featuring lexical, syntactic, and semantic analysis with enhanced error detection and symbol table management.
 
+## Author Information
+
+**Name**: Octavio Salvador Villegas Navarro  
+**Email**: octavio.villegas7760@alumnos.udg.mx
+**Student ID**: 221977608
+**Course**: Compilers
+**Project**: Extended MiniC Compiler  
+**Language**: C (implementation), MiniC (target language)  
+**Tools**: Flex, Bison, GCC  
+**Demo video**: https://drive.google.com/file/d/1Pyp5K7ikfK2nhYxfQ7Ppkw7UjgoJAHyc/view?usp=sharing 
+
 ## Description
 
 This project implements a complete compiler front-end for MiniC, a simplified C-like language. The compiler performs lexical analysis (tokenization), syntactic analysis (parsing), and semantic analysis (type checking, scope management, and symbol table construction). It includes extensive error detection and reporting capabilities for both syntactic and semantic errors.
@@ -272,16 +283,6 @@ Bison automatically handles syntactic errors and reports the line number where t
 - Limited expression evaluation (no operator precedence beyond grammar)
 - No optimization passes
 - No code generation (front-end only)
-
-## Author Information
-
-**Name**: Octavio Salvador Villegas Navarro  
-**Email**: octavio.villegas7760@alumnos.udg.mx
-**Student ID**: 221977608
-**Course**: Compilers
-**Project**: Extended MiniC Compiler  
-**Language**: C (implementation), MiniC (target language)  
-**Tools**: Flex, Bison, GCC  
 
 ## License
 
